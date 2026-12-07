@@ -1,8 +1,8 @@
 # Arunika — The Last Signal
 
-[![Make.fun competition](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Make.fun rank](https://make.fun/badge/rank/best-space-exploration-game-20261204-1200/yutostore-ind/arunika-space-game)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Make.fun reward](https://make.fun/badge/reward/best-space-exploration-game-20261204-1200/yutostore-ind/arunika-space-game)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Make.fun competition](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/yutostore-ind/arunika-space-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/yutostore-ind/arunika-space-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 A space exploration game for [make.fun's bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200?ref=y9cqn7n6): pilot the survey ship Arunika across a star map, scan planets and stations, manage fuel, and answer the lost colony ship's signal. One game folder of plain static files, no library, no network — open `game/index.html` in desktop Chrome and play.
 
